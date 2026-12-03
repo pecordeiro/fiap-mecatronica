@@ -1,15 +1,25 @@
-# FIAP - Engenharia Mecatrônica
+<p align="center">
+  <img src="assets/banner.svg" alt="FIAP - Mecatrônica" width="100%">
+</p>
 
-Códigos, exercícios e projetos da graduação em Engenharia Mecatrônica na FIAP, organizados por matéria.
+<p align="center">
+  Códigos, exercícios e projetos da graduação em Engenharia Mecatrônica na FIAP, organizados por matéria.
+</p>
 
-## Conteúdo
+<p align="center">
+  ![](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=c&logoColor=white) ![](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) ![](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+</p>
+
+---
+
+## 📚 Conteúdo
 
 | Pasta ou arquivo | O que é |
 | --- | --- |
 | `AULA 3 - CONDIÇÕES (IF, ELSE, ELIF).py` | Exercícios de condicionais em Python |
 | `main.py` | Código de apoio das aulas |
 
-## Como este repositório é organizado
+## 🗂️ Como este repositório é organizado
 
 Cada matéria ganha uma pasta própria, e cada projeto ou entrega fica dentro dela com um README curto explicando o objetivo e como executar.
 
@@ -20,10 +30,6 @@ fiap-mecatronica/
 └── README.md
 ```
 
-## Tecnologias
+## 🤖 Mais projetos
 
-Python, C/C++, Arduino e ESP32.
-
-## Autor
-
-Estudante de Engenharia Mecatrônica na FIAP. Meus projetos técnicos públicos estão em [mechatronics-lab](https://github.com/pecordeiro/mechatronics-lab).
+Meus projetos técnicos públicos estão em [mechatronics-lab](https://github.com/pecordeiro/mechatronics-lab).
